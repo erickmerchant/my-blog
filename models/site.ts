@@ -1,6 +1,7 @@
 import * as Toml from "@std/toml";
 import * as Markdown from "@erickmerchant/markdown";
 import type { HandcraftNode } from "@handcraft/lib/types";
+import { readFile } from "node:fs/promises";
 
 export type Site = {
   host: string;
@@ -18,7 +19,7 @@ export type Project = {
 };
 
 export async function getSite(): Promise<Site> {
-  const siteContent = await Deno.readTextFile("./content/site.toml");
+  const siteContent = await readFile("./content/site.toml", "utf-8");
   const site = Toml.parse(siteContent) as Site;
 
   site.bio = await Markdown.parse(site.bio as unknown as string);

@@ -2,6 +2,7 @@ import * as Toml from "@std/toml";
 import * as Fs from "@std/fs";
 import * as Markdown from "@erickmerchant/markdown";
 import type { HandcraftNode } from "@handcraft/lib/types";
+import { readFile } from "node:fs/promises";
 
 export type Post = {
   slug: string;
@@ -35,7 +36,7 @@ export async function getPublishedPosts(): Promise<Array<Post>> {
 
 export async function getPostBySlug(slug: string) {
   const path = `./content/posts/${slug}.md`;
-  const text = await Deno.readTextFile(path);
+  const text = await readFile(path, "utf-8");
   const [, toml, md] = text.split("+++\n");
   const frontmatter: {
     title?: string;

@@ -3,6 +3,8 @@ import * as Path from "@std/path";
 import * as Toml from "@std/toml";
 import { slugify } from "@std/text/unstable-slugify";
 import { parseArgs } from "@std/cli/parse-args";
+import { argv, exit } from "node:process";
+import { writeFile } from "node:fs/promises";
 
 const helpText = `
 create a new post
@@ -11,7 +13,7 @@ create a new post
 `;
 
 if (import.meta.main) {
-  const flags = parseArgs(Deno.args, {
+  const flags = parseArgs(argv.slice(1), {
     boolean: ["help"],
     string: ["title"],
     alias: {
@@ -31,12 +33,12 @@ if (import.meta.main) {
 
     await Fs.ensureDir(Path.dirname(path));
 
-    await Deno.writeTextFile(path, code);
+    await writeFile(path, code);
 
-    Deno.exit(0);
+    exit(0);
   } else {
     console.log(helpText);
 
-    Deno.exit(1);
+    exit(1);
   }
 }

@@ -1,5 +1,5 @@
 :root {
-  --background: light-dark(oklch(100% 0.0125 200), oklch(20% 0.0125 200));
-  --text: light-dark(oklch(30% 0 200), oklch(100% 0 200));
-  --accent: light-dark(oklch(40% 0.3 200), oklch(100% 0.3 200));
+  --background: light-dark(oklch(100% 0.0125 150), oklch(20% 0.0125 150));
+  --text: light-dark(oklch(30% 0 150), oklch(100% 0 150));
+  --accent: light-dark(oklch(40% 0.3 150), oklch(100% 0.3 150));
 }
