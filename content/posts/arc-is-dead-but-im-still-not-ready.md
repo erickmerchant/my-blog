@@ -12,4 +12,7 @@ end. He had to climb a ladder to get in his unit, and had the cops called on him
 once as people thought he was squatting. Anyhow this is me with Arc right now
 apparently.
 
-<image src="/media/images/arc-6-days-left.png" alt="Arc with a large red alert at the bottom saying that I have 6 days left">
+<figure>
+  <image src="/media/images/arc-6-days-left.png" alt="Arc with a large red alert at the bottom saying that I have 6 days left">
+  <figcaption>Arc with a large red alert at the bottom saying that I have 6 days left</figcaption>
+</figure>
