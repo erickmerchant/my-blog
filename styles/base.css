@@ -45,8 +45,8 @@ li {
   text-align: justify;
   text-justify: inter-word;
   text-align-last: start;
-  hyphens: auto;
-  word-break: break-word;
+  /*hyphens: auto;*/
+  /*word-break: break-word;*/
 }
 
 code {
@@ -61,7 +61,7 @@ h5,
 h6 {
   text-wrap: balance;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.25;
 
   :where(a) {
     text-decoration-thickness: 0.15em;

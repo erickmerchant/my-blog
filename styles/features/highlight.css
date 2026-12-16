@@ -1,7 +1,7 @@
 :where(.hljs) {
   * {
     color: light-dark(
-      oklch(from var(--text) 40% var(--c) h),
+      oklch(from var(--text) 30% var(--c) h),
       oklch(from var(--text) 100% var(--c) h)
     );
   }

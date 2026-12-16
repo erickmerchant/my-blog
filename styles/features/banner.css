@@ -15,7 +15,7 @@
     font-family: var(--nunito);
     font-weight: 900;
     line-height: 1;
-    max-inline-size: 40rem;
+    max-inline-size: min(40rem, 95cqi);
     margin-inline: auto;
     container-type: inline-size;
 

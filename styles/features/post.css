@@ -82,13 +82,13 @@
     }
   }
 
+  :where(img) {
+    border-radius: 0.25rem;
+    max-inline-size: 100%;
+  }
+
   :where(figure) {
     margin-block: 1rem;
-
-    :where(img) {
-      border-radius: 0.25rem;
-      max-inline-size: 100%;
-    }
 
     :where(figcaption) {
       margin-inline: 0.25rem;

@@ -1,4 +1,5 @@
 .date {
+  margin-block-start: 0.5rem;
   display: block;
   font-variant-numeric: tabular-nums;
   font-weight: 300;
