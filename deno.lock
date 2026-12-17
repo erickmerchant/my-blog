@@ -3,11 +3,11 @@
   "specifiers": {
     "jsr:@cfa/gitignore-parser@~0.1.4": "0.1.4",
     "jsr:@erickmerchant/fonts@0.10": "0.10.0",
-    "jsr:@erickmerchant/markdown@~0.3.5": "0.3.5",
-    "jsr:@erickmerchant/mine-sweeper@^2.1.4": "2.1.4",
+    "jsr:@erickmerchant/markdown@~0.3.6": "0.3.6",
+    "jsr:@erickmerchant/mine-sweeper@^2.1.5": "2.1.5",
     "jsr:@feed/feed@^1.3.0": "1.3.0",
     "jsr:@flint/framework@~0.44.2": "0.44.2",
-    "jsr:@handcraft/lib@^6.2.1": "6.2.1",
+    "jsr:@handcraft/lib@^6.2.2": "6.2.2",
     "jsr:@std/async@^1.5.1": "1.5.1",
     "jsr:@std/cli@^1.0.32": "1.0.32",
     "jsr:@std/collections@^1.1.3": "1.1.7",
@@ -24,11 +24,11 @@
     "jsr:@std/text@^1.1.0": "1.1.0",
     "jsr:@std/toml@^1.0.11": "1.0.11",
     "npm:@remix-run/mime@^1.0.1": "1.0.1",
-    "npm:highlight.js@^11.12.0": "11.12.0",
+    "npm:highlight.js@^11.13.0": "11.13.0",
     "npm:html-rewriter-wasm@~0.4.1": "0.4.1",
     "npm:lightningcss@^1.33.0": "1.33.0",
-    "npm:marked-highlight@^2.2.4": "2.2.4_marked@18.4.1",
-    "npm:marked@^18.4.1": "18.4.1",
+    "npm:marked-highlight@^2.2.4": "2.2.4_marked@18.4.2",
+    "npm:marked@^18.4.2": "18.4.2",
     "npm:parse5@^8.1.1": "8.1.1",
     "npm:subset-font@^2.10.0": "2.10.0",
     "npm:terser@^5.51.4": "5.51.4",
@@ -51,8 +51,8 @@
         "npm:unifont"
       ]
     },
-    "@erickmerchant/markdown@0.3.5": {
-      "integrity": "48243e20351574ee7f9976dfdc7debccb8ac3437d9860536dab49f8d017bf7f8",
+    "@erickmerchant/markdown@0.3.6": {
+      "integrity": "d760057f19c0cb9e8b46df210292d714860305fb8d2b758ab60f706e4cbc1346",
       "dependencies": [
         "jsr:@handcraft/lib",
         "npm:highlight.js",
@@ -61,8 +61,8 @@
         "npm:parse5"
       ]
     },
-    "@erickmerchant/mine-sweeper@2.1.4": {
-      "integrity": "8059dcc8e5a028841a660647a3c7d2b0625dc532700bae2fe8122b1cca3bdd53",
+    "@erickmerchant/mine-sweeper@2.1.5": {
+      "integrity": "da313795acee0f5405f7d2ca3240a661a9246b0e7c475b3e0d226d92cb1591df",
       "dependencies": [
         "jsr:@handcraft/lib"
       ]
@@ -87,8 +87,8 @@
         "npm:terser"
       ]
     },
-    "@handcraft/lib@6.2.1": {
-      "integrity": "75ace31d3f7f70911ded6256a9bd6eb7b812c646099defaac0b63543b457f363",
+    "@handcraft/lib@6.2.2": {
+      "integrity": "2d9654d70cf2c837d5320a0ec04518d77e68e744f37804a9b2ea7f45bb681a8c",
       "dependencies": [
         "jsr:@std/html"
       ]
@@ -226,8 +226,8 @@
     "harfbuzzjs@1.6.4": {
       "integrity": "sha512-T/PyfhVt1gGR2Tkf5KJUj1DQFkVBXHw552lS1iLEEDhV1Lukb3eq1pk2ov85kgbT2YUiZtJBTak9w+M7YgzUEQ=="
     },
-    "highlight.js@11.12.0": {
-      "integrity": "sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg=="
+    "highlight.js@11.13.0": {
+      "integrity": "sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw=="
     },
     "html-rewriter-wasm@0.4.1": {
       "integrity": "sha512-lNovG8CMCCmcVB1Q7xggMSf7tqPCijZXaH4gL6iE8BFghdQCbaY5Met9i1x2Ex8m/cZHDUtXK9H6/znKamRP8Q=="
@@ -306,14 +306,14 @@
         "lightningcss-win32-x64-msvc"
       ]
     },
-    "marked-highlight@2.2.4_marked@18.4.1": {
+    "marked-highlight@2.2.4_marked@18.4.2": {
       "integrity": "sha512-PZxisNMJDduSjc0q6uvjsnqqHCXc9s0eyzxDO9sB1eNGJnd/H1/Fu+z6g/liC1dfJdFW4SftMwMlLvsBhUPrqQ==",
       "dependencies": [
         "marked"
       ]
     },
-    "marked@18.4.1": {
-      "integrity": "sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==",
+    "marked@18.4.2": {
+      "integrity": "sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==",
       "bin": true
     },
     "mdn-data@2.27.1": {
@@ -396,11 +396,11 @@
   "workspace": {
     "dependencies": [
       "jsr:@erickmerchant/fonts@0.10",
-      "jsr:@erickmerchant/markdown@~0.3.5",
-      "jsr:@erickmerchant/mine-sweeper@^2.1.4",
+      "jsr:@erickmerchant/markdown@~0.3.6",
+      "jsr:@erickmerchant/mine-sweeper@^2.1.5",
       "jsr:@feed/feed@^1.3.0",
       "jsr:@flint/framework@~0.44.2",
-      "jsr:@handcraft/lib@^6.2.1",
+      "jsr:@handcraft/lib@^6.2.2",
       "jsr:@std/cli@^1.0.32",
       "jsr:@std/fs@^1.0.24",
       "jsr:@std/path@^1.1.6",
