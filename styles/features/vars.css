@@ -1,7 +1,7 @@
 :root {
-  --brand: oklch(20% 0.1 210);
+  --brand: oklch(20% 0.025 210);
   --white: oklch(from var(--brand) 95% 0.01 h);
   --background: light-dark(var(--white), var(--brand));
   --text: light-dark(var(--brand), var(--white));
-  --accent: oklch(from var(--text) l calc(c + 0.2) h);
+  --accent: oklch(from var(--text) l calc(c + 0.3) h);
 }
