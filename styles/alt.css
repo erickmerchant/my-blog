@@ -1,8 +1,8 @@
 @import "../fonts/nunito.css";
 @import "../fonts/figtree.css";
-@import "./vars.css";
-@import "./base.css" layer;
-@import "./page.css" layer;
+@import "./features/vars.css";
+@import "./features/base.css" layer;
+@import "./features/main.css" layer;
 @import "./features/banner.css" layer;
 @import "./features/footer.css" layer;
 @import "./features/404.css" layer;
